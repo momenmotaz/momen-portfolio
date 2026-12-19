@@ -2,8 +2,6 @@
 
 Welcome to my personal portfolio repository! This portfolio showcases my projects, skills, and experience as a Cloud & DevOps Engineer.
 
-<img width="100%" alt="Portfolio Screenshot" src="graduated.jpg">
-
 ## 🛠️ Features
 
 - **Premium UI/UX**: Dark mode aesthetic with glassmorphism and glowing effects.
